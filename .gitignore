@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+audit/events.jsonl
+audit/events-v2.jsonl
+evaluation/results/
+*.tar.gz
+*.sha256
